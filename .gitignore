@@ -1,0 +1,4 @@
+# Ignore Python cache and environment 
+_pychache_/
+.env
+.DS_Store
