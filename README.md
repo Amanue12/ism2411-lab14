@@ -1,3 +1,7 @@
 # ISM2411 Lab 14 — Clean a Messy Sales CSV
+
 Name: Amanuel Gilliam 
-command: clean.py
+
+How to Run: 
+''' bash 
+ python3 clean.py
